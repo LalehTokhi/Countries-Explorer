@@ -1,0 +1,2 @@
+# Countries Explorer
+A simple React app called Countries Explorer that uses the REST Countries API to load country data and lets users search (debounced 500ms; triggers when you type at least 2 characters), filter by region (all, Africa, Americas, Asia, Europe, Oceania), view each country’s flag, name, region, and population, and properly handles loading and errors (shows “Loading countries…”, an error message with a Retry button, and “No results found” when applicable); to run, clone the repo, run npm install, then npm run dev (built with Vite).
